@@ -5,6 +5,12 @@
 
 # RunMoa public website work log
 
+## 2026-11-24 — Publish the November 24 privacy revision [Claude Code]
+
+- At the user's request, published the Korean and English privacy policies effective November 24, 2026 for RunMoa 1.3.2: deleting Garmin records also removes them, with their notes and shoe assignments, from the iCloud personal backup at the next iCloud backup, after an in-app confirmation; the Overview now lists Flyover with Run Detail and Sticker Editing as screens that show AdMob banners. A revision line was added; section anchors and links are unchanged.
+- Source: `docs/ko|en/privacy/index.html` in the app repository (byte-identical).
+- Not changed: root `privacy.md` still carries the October 29 text.
+
 ## 2026-11-08 — Publish the Garmin-era privacy policy (Claude Code)
 
 - At the user's request, replaced the Korean and English privacy policies with the November 8, 2026 revision for RunMoa 1.3.0: the Direct Garmin integration is described as offered (no longer "in development"), with current categories, purposes, retention, operational diagnostics, international processing, consent and safeguards.
