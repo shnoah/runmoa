@@ -5,6 +5,11 @@
 
 # RunMoa public website work log
 
+## 2026-12-06 — Rename the run report menu in the privacy policy [Claude Code]
+
+- At the user's request, the Korean and English privacy policies now name the in-app menu ‘기록 제보’ / “Report Run”, matching the app. No change to data handling; effective date unchanged (December 6, 2026).
+- Source: `docs/ko|en/privacy/index.html` in the app repository (byte-identical).
+
 ## 2026-12-06 — Publish Terms of Use and the December 6 privacy revision [Claude Code]
 
 - At the user's request, published the Korean and English Terms of Use (new `ko|en/terms/`, effective December 6, 2026) and the privacy policies effective December 6, 2026 for RunMoa 1.3.3. The privacy policy adds run problem reports and in-app Contact Us (what is sent, deleted after 30 days) and links to the Terms in the footer. The RunMoa app now opens these web pages instead of in-app copies.
