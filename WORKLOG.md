@@ -5,6 +5,12 @@
 
 # RunMoa public website work log
 
+## 2026-12-06 — Publish Terms of Use and the December 6 privacy revision [Claude Code]
+
+- At the user's request, published the Korean and English Terms of Use (new `ko|en/terms/`, effective December 6, 2026) and the privacy policies effective December 6, 2026 for RunMoa 1.3.3. The privacy policy adds run problem reports and in-app Contact Us (what is sent, deleted after 30 days) and links to the Terms in the footer. The RunMoa app now opens these web pages instead of in-app copies.
+- Source: `docs/ko|en/terms|privacy/index.html` in the app repository (byte-identical). Sitemap lists the terms pages.
+- Not changed: root `privacy.md` and `privacy/index.html`.
+
 ## 2026-11-24 — Publish the November 24 privacy revision [Claude Code]
 
 - At the user's request, published the Korean and English privacy policies effective November 24, 2026 for RunMoa 1.3.2: deleting Garmin records also removes them, with their notes and shoe assignments, from the iCloud personal backup at the next iCloud backup, after an in-app confirmation; the Overview now lists Flyover with Run Detail and Sticker Editing as screens that show AdMob banners. A revision line was added; section anchors and links are unchanged.
