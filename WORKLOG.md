@@ -5,6 +5,11 @@
 
 # RunMoa public website work log
 
+## 2026-12-23 — Announce the optional 180-day storage change [Claude Code]
+
+- At the user's request, the Korean and English privacy policies and Terms announce a change effective January 22, 2027: Garmin activities the app has not received may be kept up to 180 days for accounts that separately agree in the app, for activities received after agreeing. Otherwise the limit stays at 30 days. Current effective date (December 22, 2026) is unchanged.
+- Not included: the draft on narrower run report contents for app 1.3.5. FAQ still states the current 30 days; update it on January 22, 2027.
+
 ## 2026-12-06 — Rename the run report menu in the privacy policy [Claude Code]
 
 - At the user's request, the Korean and English privacy policies now name the in-app menu ‘기록 제보’ / “Report Run”, matching the app. No change to data handling; effective date unchanged (December 6, 2026).
